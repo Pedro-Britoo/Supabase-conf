@@ -1,0 +1,39 @@
+Uma VPS (como DigitalOcean, Contabo, AWS, etc.)
+SSH
+Docker e Docker Compose 
+PostgreSQL configurado na VPS 
+Chaves JWT - da pra gerar uma na net
+
+instala o dock e o compose
+curl -fsSL https://get.docker.com -o get-docker.sh
+sudo sh get-docker.sh
+
+da permissao para o seu usuario com UMOD
+
+e instala o compose apt install docker-compose -y
+
+
+(Clona o repo do git deles !! lembre que tem documentacao)
+git clone https://github.com/supabase/supabase.git 
+
+
+configura a .env com a documentação do supabase
+
+POSTGRES_PASSWORD=your_secure_password
+JWT_SECRET=your_jwt_secret
+SUPABASE_ANON_KEY=your_anon_key
+SUPABASE_SERVICE_ROLE_KEY=your_service_role_key
+
+
+
+configura a penca de chaves do supa 
+
+
+sobe o container
+docker-compose up -d
+
+
+
+e testa
+
+docker ps
